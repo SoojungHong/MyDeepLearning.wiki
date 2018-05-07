@@ -10,3 +10,5 @@ The following is an example pf the graph of computation.
 **Advantage to use TensowFlow**
 
 it is possible to break up the graph into several chunks and run them in parallel across multiple CPUs or GPUs. TensorFlow also supports distributed computing, so you can train colossal neural networks on humongous training sets in a reasonable amount of time by splitting the computations across hundreds of servers 
+
+TensorFlow can train a network with millions of parameters on a training set composed of billions of instances with millions of features each.
