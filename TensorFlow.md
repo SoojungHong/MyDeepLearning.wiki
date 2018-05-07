@@ -78,3 +78,8 @@ Take the following steps to install TensorFlow in an Anaconda environment:
 
      (targetDirectory)$ pip install --ignore-installed --upgrade \
      https://storage.googleapis.com/tensorflow/mac/cpu/tensorflow-1.8.0-py2-none-any.whl
+
+
+**Be careful when you import TensorFlow in Anaconda**
+How to fix error
+https://stackoverflow.com/questions/44619596/tensorflow-import-error-in-anaconda
