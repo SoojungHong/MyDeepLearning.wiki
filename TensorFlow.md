@@ -13,5 +13,7 @@ it is possible to break up the graph into several chunks and run them in paralle
 
 TensorFlow can train a network with millions of parameters on a training set composed of billions of instances with millions of features each.
 
+
 **Python API**
+
 It provides a very simple Python API called TF.Learn2 (tensorflow.contrib.learn), compatible with Scikit-Learn. As you will see, you can use it to train various types of neural networks in just a few lines of code. It was previously an independent project called Scikit Flow 
