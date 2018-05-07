@@ -23,4 +23,4 @@ Several other high-level APIs have been built independently on top of TensorFlow
 
 
 **How to distribute TensorFlow across multiple devices**
-https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1201.png
+![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1201.png)
