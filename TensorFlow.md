@@ -20,3 +20,7 @@ It provides a very simple Python API called TF.Learn2 (tensorflow.contrib.learn)
 
 
 Several other high-level APIs have been built independently on top of TensorFlow, such as Keras (now available in tensorflow.contrib.keras) or Pretty Tensor.
+
+
+**How to distribute TensorFlow across multiple devices**
+https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1201.png
