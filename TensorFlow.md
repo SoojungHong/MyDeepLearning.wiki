@@ -12,3 +12,6 @@ The following is an example pf the graph of computation.
 it is possible to break up the graph into several chunks and run them in parallel across multiple CPUs or GPUs. TensorFlow also supports distributed computing, so you can train colossal neural networks on humongous training sets in a reasonable amount of time by splitting the computations across hundreds of servers 
 
 TensorFlow can train a network with millions of parameters on a training set composed of billions of instances with millions of features each.
+
+**Python API**
+It provides a very simple Python API called TF.Learn2 (tensorflow.contrib.learn), compatible with Scikit-Learn. As you will see, you can use it to train various types of neural networks in just a few lines of code. It was previously an independent project called Scikit Flow 
