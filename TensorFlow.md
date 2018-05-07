@@ -27,6 +27,7 @@ Several other high-level APIs have been built independently on top of TensorFlow
 
 
 **How to install TensorFlow in Anaconda environment**
+
 (reference : https://www.tensorflow.org/install/install_mac)
 
 
