@@ -26,4 +26,5 @@ Several other high-level APIs have been built independently on top of TensorFlow
 ![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_1201.png)
 
 **Two parts of TensorFlow program**
+
 A TensorFlow program is typically split into two parts: the first part builds a computation graph (this is called the construction phase), and the second part runs it (this is the execution phase). The construction phase typically builds a computation graph representing the ML model and the computations required to train it. The execution phase generally runs a loop that evaluates a training step repeatedly (for example, one step per mini-batch), gradually improving the model parameters. We will go through an example shortly.
